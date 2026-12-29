@@ -38,7 +38,7 @@ The second one is a prison, and it's always dark in there.
 
 ![A temple on a cloud island above the End](images/sky-of-the-gods.jpg)
 
-The third one is above the End. Somebody is already sitting on the throne. You only get to the fourth one in your sleep.
+The third one is above the End. Somebody is already sitting on the throne. There's also a fourth one, the [sleep dimension](../../wiki/The-dream), but that one is very complicated.
 
 ## Finding things out
 
