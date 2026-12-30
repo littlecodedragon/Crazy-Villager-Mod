@@ -1,5 +1,7 @@
 # Crazy Villager Mod
 
+A Fabric mod for Minecraft 26.3. [Download](../../releases/latest) · [Wiki](../../wiki)
+
 [![Watch the trailer on YouTube](images/trailer.jpg)](https://youtu.be/Hxyr4ZpzSsU)
 
 [Trailer in German](https://youtu.be/4he4gKN2eEE)
@@ -26,7 +28,13 @@ You can eat a lot of new things in this mod. You shouldn't eat all of them. Live
 
 Please don't eat the Booger Apple.
 
-## Four new dimensions
+## Under the restaurant
+
+![Adroschlau in his colorful cellar, the toilets are behind the doors](images/cellar.jpg)
+
+There are villages where nobody is normal, and they have a restaurant. If there's a trapdoor in the floor, Adronau's brother lives below it. You can ask him about all his toilets. Just don't break anything down there, or you'll meet his granny.
+
+## Five new dimensions
 
 ![A snot village in the booger dimension](images/snot-village.jpg)
 
@@ -38,7 +46,7 @@ The second one is a prison, and it's always dark in there.
 
 ![A temple on a cloud island above the End](images/sky-of-the-gods.jpg)
 
-The third one is above the End. Somebody is already sitting on the throne. There's also a fourth one, the [sleep dimension](../../wiki/The-dream), but that one is very complicated.
+The third one is above the End. Somebody is already sitting on the throne. There's also a fourth one, the [sleep dimension](../../wiki/The-dream), but that one is very complicated. The fifth one is at the very bottom, below the prison, and it's tiny. You get there through a toilet.
 
 ## Finding things out
 
@@ -46,7 +54,7 @@ The mod doesn't explain anything in game. Just play normal survival, it's the mo
 
 ## Download
 
-Get the jar from the [releases page](../../releases) and put it into your `mods` folder, together with the mods below.
+Get the jar from the [releases page](../../releases/latest) and put it into your `mods` folder, together with the mods below.
 
 ## What you need
 
@@ -56,6 +64,8 @@ Get the jar from the [releases page](../../releases) and put it into your `mods`
 - [Chest Cavity](https://www.curseforge.com/minecraft/mc-mods/chest-cavity) if you want the organs you find to do something. It's optional too, and there's no version for 26.3 yet.
 
 On a server, the mod, Fabric API, Modonomicon and Trinkets Updated have to be installed on the server and on every client. The two WATERMeDIA mods only matter on the client.
+
+New commercials and Tagesschlau episodes come from the releases here, the game checks for them when it starts, and so does a server. If you don't want that, set `download` to `false` in `config/kaputteradronau-folgen.json`.
 
 Make a backup before you add it to a world you care about. Some things in this mod blow very big holes into it.
 
