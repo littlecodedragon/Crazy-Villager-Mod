@@ -6,6 +6,8 @@ A Fabric mod for Minecraft 26.3. [Download](../../releases/latest) · [Wiki](../
 
 [Trailer in German](https://youtu.be/4he4gKN2eEE)
 
+[Trailer for 1.1.0](https://youtu.be/xpyaM8vDtCg) · [in German](https://youtu.be/z7Z0YVttW9I)
+
 ![Wizard, Snot Villager, a loaf of bread, Broken Adronau, Grändiyges Pig, Crack Witch and Snot Slime](images/header.png)
 
 This mod is about villagers who are crazy. Like the villager who is looking for his Broken Leather Shoe underground. Or villagers who sneeze and pull you into another dimension.
