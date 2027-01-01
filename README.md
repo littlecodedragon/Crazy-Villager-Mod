@@ -26,7 +26,7 @@ It walks on two legs, it has a walking stick and it's furious with you. It even 
 
 ![Liverwurst, Booger Pancake, Booger Carrot, Orange and Booger Apple](images/food.png)
 
-You can eat a lot of new things in this mod. You shouldn't eat all of them. Liverwurst gets its own bar above your hunger. You make pancakes by dropping an anvil on something, and it matters what you drop it on. Oranges are mostly harmless.
+You can eat a lot of new things in this mod. You shouldn't eat all of them. Liverwurst gets its own bar above your hunger. You make pancakes by dropping an anvil on something, and it matters what you drop it on. Oranges and tomatoes are mostly harmless. And there's pizza.
 
 Please don't eat the Booger Apple.
 
@@ -69,7 +69,7 @@ On a server, the mod, Fabric API, Modonomicon and Trinkets Updated have to be in
 
 New commercials and Tagesschlau episodes come from the releases here, the game checks for them when it starts, and so does a server. If you don't want that, set `download` to `false` in `config/kaputteradronau-folgen.json`.
 
-Make a backup before you add it to a world you care about. Some things in this mod blow very big holes into it.
+Make a backup before you add it to a world you care about. Some things in this mod blow very big holes into it, and one of them deletes it.
 
 The mod is in English and German. A lot of the names started out as German jokes, so in German you get a few more of them.
 
